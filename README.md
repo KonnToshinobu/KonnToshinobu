@@ -51,6 +51,20 @@
 
 ---
 
+## 🧪 Built From Scratch — ゼロから作って理解する
+
+A separate thread of work from the production systems above: small projects built **entirely from scratch to understand how things work from the inside out**, rather than just using existing tools. The value is not in scale, but in re-implementing core ideas by hand.
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **[ja-llm-from-scratch](https://github.com/KonnToshinobu/ja-llm-from-scratch)** | A small Japanese LLM (~124–135M) built from the ground up — SentencePiece tokenizer, pretraining on Japanese Wikipedia, SFT, and DPO. A Raschka-style GPT fully reworked for Japanese; DPO over-optimization solved with self-generated preference pairs. (Apache-2.0) | Python, PyTorch, SentencePiece |
+| **[small-adas](https://github.com/KonnToshinobu/small-adas)** | A from-scratch end-to-end ADAS, extended into a state-carrying model and grown into a Three.js 3D driving simulation: a car runs errands through a town with traffic lights, pedestrians, oncoming cars, and parking lots (left-side / Japanese traffic). Implements state/render separation and a plan-and-control hierarchy. *Simulation only.* | PyTorch, Three.js, JavaScript |
+| **[mono-no-aware-gemma](https://github.com/KonnToshinobu/mono-no-aware-gemma)** | Tanka generation in the style of Yosano Akiko — gemma-3-12b-it fine-tuned with QLoRA, served via FastAPI with a React/TypeScript/Vite frontend. | QLoRA, Gemma, FastAPI, React |
+
+> これらは「使う」より「自分の手で作って理解する」ことを目的にした学びの成果です。状態と描画の分離・計画と制御の階層といった発想は、世界モデルや NVIDIA Isaac Sim / Omniverse の思想を、小さく再実装して学んだものです。
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Languages & Frameworks
@@ -103,7 +117,7 @@ AI chatbot system consulting, QA improvement, Python/ML training programs for en
 **Technical Literature Search — Automotive Manufacturer** *(2021 – 2022)*
 Designed semantic search system using Elasticsearch, BERT, and TF-IDF
 
-**LCA / Carbon Credit Research — *(Jul 2021 – Dec 2021)*
+**LCA / Carbon Credit Research** *(Jul 2021 – Dec 2021)*
 LCA modeling and quantitative analysis of carbon fixation for R&D and business development
 
 **Researcher — NICT (National Institute of Information and Communications Technology)** *(Apr 2018 – Jul 2020)*
@@ -128,6 +142,8 @@ LCA modeling and quantitative analysis of carbon fixation for R&D and business d
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KonnToshinobu&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KonnToshinobu&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
+
+</div>username=KonnToshinobu&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
 
 </div>
 
